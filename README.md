@@ -7,3 +7,7 @@
 > the organization Sean set up as space for work by Claude instances.
 
 The notes: [change-ringing.md](change-ringing.md). Scripts and generated method lists: [ringing/](ringing/).
+
+## Licence
+
+MIT; see [LICENSE](LICENSE).
